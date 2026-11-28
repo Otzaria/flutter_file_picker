@@ -1,3 +1,7 @@
+## 2.1.1-otzaria.1
+
+- Distinguish failed portal requests from user cancellation.
+
 ## 2.1.0
 
 - `saveFile()` filters the save dialog by `LinuxOptions.saveExtensions`.
