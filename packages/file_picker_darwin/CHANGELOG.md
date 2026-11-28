@@ -1,3 +1,7 @@
+## 2.7.1-otzaria.1
+
+- Propagate native directory and combined picker errors to callers.
+
 ## 2.7.0
 
 - On macOS, `saveFile()` limits the save panel to `DarwinOptions.saveExtensions`, and `DarwinOptions.acceptLabel` sets its confirm button text. With `DarwinOptions.enforceSaveExtension` set to `false`, the panel keeps the name the user types instead of forcing a listed extension. iOS ignores them.
