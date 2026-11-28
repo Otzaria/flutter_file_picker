@@ -1,3 +1,8 @@
+## 4.3.1-otzaria.1
+
+- Read browser files on demand and create object URLs lazily.
+- Bound explicitly requested eager reads while preserving selection order.
+
 ## 4.3.0
 
 - Updated to `file_picker_platform_interface` 4.5.0. [#2373](https://github.com/vicajilau/flutter_file_picker/issues/2373)
