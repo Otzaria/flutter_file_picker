@@ -1,3 +1,9 @@
+## 2.4.1-otzaria.1
+
+- Preserve complete SAF URIs and nullable identifiers.
+- Preserve directory errors and mixed extension filters.
+- Keep decoded image dimensions within the configured bound.
+
 ## 2.4.0
 
 - Updated to `file_picker_platform_interface` 4.5.0. [#2373](https://github.com/vicajilau/flutter_file_picker/issues/2373)
